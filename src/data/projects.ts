@@ -107,7 +107,7 @@ The work is site-responsive, shaped by each venue's architectural character. A t
       music: "Emily Heather Manica (Original, live)",
       premiere: "June 28, 2026 — Pergine Festival, Italy",
       production: "Compagnia Abbondanza/Bertoni",
-      credits: "Supported by: Zerogrammi – Permutazioni 2025, Il Vaporetto dell'Immaginario - Venice. Photography: Stefano Manica, Matteo Rioda",
+      credits: "Supported by: Zerogrammi – Permutazioni 2025, Il Vaporetto dell'Immaginario - Venice. Photography: Stefano Manica, Matteo Rioda. Video maker: Giulia Pec Lenzi. Technician & Sound Design: Marco Bissoli",
       presentations: [
         "March 20, 2026 — Rovereto, Abbondanza/Bertoni Informal Showing",
         "April 16, 2026 — Trento, Italy",
