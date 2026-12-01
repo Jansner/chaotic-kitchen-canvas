@@ -125,7 +125,8 @@ The work is site-responsive, shaped by each venue's architectural character. A t
       { title: "Work in Progress", url: "https://youtu.be/w-kWC1IbUhE", type: "other" }
     ],
     type: 'performance',
-    order: 1
+    order: 1,
+    hidden: true
   },
   {
     id: "strangers-in-the-night",

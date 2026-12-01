@@ -12,3 +12,4 @@
 - [x] Remove duplicate photographs from every work gallery and Films & Gallery.
 - [x] Add compact linked press reviews beneath the Strangers in the Night media.
 - [x] Credit Giulia Pec Lenzi (video maker) and Marco Bissoli (technician & sound design) on Balance In.
+- [x] Temporarily hide Balance In from the Works listing while preserving its content.
