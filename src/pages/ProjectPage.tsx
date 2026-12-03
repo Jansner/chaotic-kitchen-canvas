@@ -502,6 +502,10 @@ const ProjectPage = () => {
                   </div>
                 )}
 
+                {project.videoNote && (
+                  <p className="text-xs text-muted-foreground/80 pt-2">{project.videoNote}</p>
+                )}
+
                 {projectReviews.length > 0 && (
                   <aside className="pt-3 border-t border-border/60" aria-labelledby="project-reviews-heading">
                     <h2 id="project-reviews-heading" className="text-xs uppercase tracking-widest text-muted-foreground mb-3">

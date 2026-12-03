@@ -13,3 +13,4 @@
 - [x] Add compact linked press reviews beneath the Strangers in the Night media.
 - [x] Credit Giulia Pec Lenzi (video maker) and Marco Bissoli (technician & sound design) on Balance In.
 - [x] Temporarily hide Balance In from the Works listing while preserving its content.
+- [x] Publish Balance In again with only the official trailer and a note that other video material must be requested.

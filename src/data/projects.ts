@@ -40,6 +40,7 @@ export interface Project {
     keyThemes?: string[];
   };
   videoLinks?: VideoLink[];
+  videoNote?: string; // Shown beneath the video links, e.g. that further material must be requested
   imageUrl?: string;
   galleryImages?: string[];
   type: 'performance' | 'film';
@@ -119,14 +120,11 @@ The work is site-responsive, shaped by each venue's architectural character. A t
       ]
     },
     videoLinks: [
-      { title: "Official Trailer", url: "https://youtu.be/SiBl7MHmmwk", type: "trailer" },
-      { title: "Trailer 2", url: "https://youtu.be/7K98tnFIUBI", type: "trailer" },
-      { title: "Full Length Work", url: "https://youtu.be/XbY0vqj1EHs", type: "performance" },
-      { title: "Work in Progress", url: "https://youtu.be/w-kWC1IbUhE", type: "other" }
+      { title: "Official Trailer", url: "https://youtu.be/SiBl7MHmmwk", type: "trailer" }
     ],
+    videoNote: "Other video material has to be requested.",
     type: 'performance',
-    order: 1,
-    hidden: true
+    order: 1
   },
   {
     id: "strangers-in-the-night",
